@@ -15,7 +15,7 @@ export default function App() {
         <Route path="/browse" element={<BrowseItems />} />
         <Route path="/items/:id" element={<ItemDetails />} />
       </Routes>
-      <footer>Tanushi Tyagi | Roll Number: __________</footer>
+      <footer>Ansh Tyagi | Roll Number: 2500320100229</footer>
     </div>
   );
 }
